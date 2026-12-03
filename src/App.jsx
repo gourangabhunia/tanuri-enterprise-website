@@ -735,7 +735,7 @@ function Footer({ onOpenCatalog }) {
 
           <a className="inline-flex items-center gap-2 text-xs font-bold text-[#ff8b4c]" href={`tel:+${PHONE}`}>
             <Phone size={15} />9836548737
-            <MailIcon size={15} /> nimaipramanik1997@gmail.com
+            <MailIcon size={15} /> tanusri.entr@gmail.com
           </a>
         </div>
 
